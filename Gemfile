@@ -5,7 +5,7 @@ gem "rails", "~> 7.2.3"
 # The original asset pipeline for Rails [https://github.com/rails/sprockets-rails]
 gem "sprockets-rails"
 # Base de datos PostgreSQL
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.6"
 
 # ============================================================================
 # ORACLE (COMENTADO - Registro histórico de intento inicial)
